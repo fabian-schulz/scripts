@@ -9,6 +9,8 @@ cp_sh_script() {
 
     cp "$script_location" "$target_dir/$executable"
     chmod +x "$target_dir/$executable"
+
+    echo "Copied '$script_location' to '$target_dir/$executable'."
 }
 
 # Request root rights if not already present

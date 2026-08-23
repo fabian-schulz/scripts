@@ -20,5 +20,6 @@ fi
 echo "Running with sudo..."
 
 cp_sh_script "uni/print_lxhalle.sh"
+cp_sh_script "printing/pdf_booklet.sh"
 cp_sh_script "macos/watch.sh"
 cp_sh_script "macos/clean_dsstore.sh"
